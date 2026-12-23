@@ -1,0 +1,13 @@
+index หน้าหลัก
+register หน้าสมัครสมาชิก
+return หน้าคืนหนังสือ
+member จัดการสมาชิก
+auth หน้าตรวจสอบสิทธิ์
+books หน้าจัดการหนังสือ
+borrow หน้ายืมหนังสือ
+logout ออกจากระบบ
+login เข้าสู่ระบบ
+
+user/history.php หน้าประวัติยืม
+user/return.php คืนหนังสือ
+user/borrow.php หน้ายืมหนังสือ
